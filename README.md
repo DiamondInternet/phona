@@ -6,7 +6,12 @@
 
 <p align="center"><a href="https://phona.app"><b>Open phona.app</b></a></p>
 
-<p align="center">⭐ <b>Help others find this page: star this repo.</b> GitHub ranks search results by stars, so every star puts this app in front of the next person looking for it. One click, and the best way to support an independent app.</p>
+<br>
+
+<h2 align="center">⭐ Star this repo to help others find it ⭐</h2>
+<p align="center">GitHub ranks search results by stars, so every star puts this app in front of the next person searching for it.<br>One click, and the best way to support an independent app.</p>
+
+<br>
 
 ---
 
