@@ -26,8 +26,8 @@ Works with WordPress, Shopify, Wix, Squarespace and plain HTML in three steps: c
 
 ## Try it
 
-Free to start at [phona.app](https://phona.app). Phona is also the engine behind [GuestAssistant](https://github.com/diamond-internet/guestassistant).
+Free to start at [phona.app](https://phona.app). Phona is also the engine behind [GuestAssistant](https://github.com/diamondinternet/guestassistant).
 
 ---
 
-Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamond-internet](https://github.com/diamond-internet).
+Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamondinternet](https://github.com/diamondinternet).
