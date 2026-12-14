@@ -6,6 +6,8 @@
 
 <p align="center"><a href="https://phona.app"><b>Open phona.app</b></a></p>
 
+<p align="center">⭐ <b>Help others find this page: star this repo.</b> GitHub ranks search results by stars, so every star puts this app in front of the next person looking for it. One click, and the best way to support an independent app.</p>
+
 ---
 
 This repository is the project's home on GitHub. The source code is not published; the app runs at [phona.app](https://phona.app).
